@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Level 1 Project</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #0f0e0e;
+            padding: 15px;
+            text-align: left;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 20px;
+            font-size: 18px;
+        }
+
+        nav a:hover {
+            color: yellow;
+        }
+
+        img {
+            width: 100px;
+            margin-top: 20px;
+            border-radius: 10px;
+        }
+
+        h2 {
+            color: rgb(224, 5, 5);
+            text-decoration: none;
+            margin: 0 20px;
+            font-size: 18px;
+        }
+
+        h2:hover{
+            color: black;
+        }
+
+        /* button[type="submit"] {
+            background-color: rgb(236, 52, 11);
+            color: white;
+            transition: 0.3s;
+        }
+
+        button[type="submit"]:hover{
+            background-color: rgb(100, 20, 220);
+        } */
+
+
+        input {
+            padding: 8px;
+            margin: 5px;
+            width: 200px;
+        }
+
+        button {
+            padding: 8px 15px;
+            margin-top: 10px;
+            cursor: pointer;
+        }
+
+        .calculator {
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="#">Home |</a>
+        <a href="#">About |</a>
+        <a href="#">Contact |</a>
+        <a href="#">Course |</a>
+        <a href="#">Internship |</a>
+    </nav>
+
+    <h1>Welcome To Cognifyz Technologies</h1>
+    <p>Welcome To Internship Program</p>
+
+    <img src="https://t3.ftcdn.net/jpg/02/94/63/76/360_F_294637633_4eBaHE24EgCSo75m6PuEe5aMFBA5Pe2J.jpg" alt="Sample Image">
+
+    <!-- Form -->
+    <h2>
+        <button onclick="showGreeting()">Show Greeting</button>
+        <br>
+        <input type="text" placeholder="Enter your email">
+        <button id="colorBtn">Submit</button>
+    </h2>
+
+ 
+    <div class="calculator">
+        <h3>Simple Addition Calculator</h3>
+        <input type="number" id="num1" placeholder="First Number">
+        <input type="number" id="num2" placeholder="Second Number">
+        <br>
+        <button onclick="addNumbers()">Add</button>
+        <p id="result"></p>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
